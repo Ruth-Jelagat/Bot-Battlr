@@ -1,0 +1,65 @@
+{
+  "bots": [
+    {
+      "id": 1,
+      "name": "Optimus Prime",
+      "health": 120,
+      "damage": 45,
+      "armor": 80,
+      "catchphrase": "Freedom is the right of all sentient beings.",
+      "avatar_url": "https://cdn.pixabay.com/photo/2016/03/31/19/14/robot-1295399_1280.png",
+      "bot_class": "Leader"
+    },
+    {
+      "id": 2,
+      "name": "RoboRanger",
+      "health": 95,
+      "damage": 55,
+      "armor": 40,
+      "catchphrase": "Justice is made of steel.",
+      "avatar_url": "https://cdn.pixabay.com/photo/2017/01/31/19/14/robot-2027194_1280.png",
+      "bot_class": "Scout"
+    },
+    {
+      "id": 3,
+      "name": "Cyborg Nova",
+      "health": 110,
+      "damage": 50,
+      "armor": 60,
+      "catchphrase": "Systems online. Let’s roll!",
+      "avatar_url": "https://cdn.pixabay.com/photo/2018/02/03/23/45/robot-3127404_1280.png",
+      "bot_class": "Fighter"
+    },
+    {
+      "id": 4,
+      "name": "Titan-X",
+      "health": 140,
+      "damage": 65,
+      "armor": 90,
+      "catchphrase": "Unstoppable force of metal!",
+      "avatar_url": "https://cdn.pixabay.com/photo/2021/02/07/11/13/robot-5990108_1280.png",
+      "bot_class": "Tank"
+    },
+    {
+      "id": 5,
+      "name": "Bolt Blazer",
+      "health": 100,
+      "damage": 40,
+      "armor": 50,
+      "catchphrase": "Speed is my strongest weapon.",
+      "avatar_url": "https://cdn.pixabay.com/photo/2014/04/02/17/05/robot-307260_1280.png",
+      "bot_class": "Speedster"
+    },
+    {
+      "id": 6,
+      "name": "MechaMonk",
+      "health": 90,
+      "damage": 35,
+      "armor": 30,
+      "catchphrase": "Peace… unless you start something.",
+      "avatar_url": "https://cdn.pixabay.com/photo/2018/02/03/23/45/robot-3127404_1280.png",
+      "bot_class": "Support"
+    }
+  ]
+}
+
